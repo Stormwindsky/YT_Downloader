@@ -1,3 +1,7 @@
+# 4 legal thing here:
+
+https://github.com/Stormwindsky/YT_Downloader/blob/main/LICENSE_NOTICE.md
+
 # YouTube Video Downloader (Python)
 
 A simple, cross-platform Python script to download YouTube videos in MP4 or MP3 format. This project is licensed under **CC0 1.0 Universal**.
