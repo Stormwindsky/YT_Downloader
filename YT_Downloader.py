@@ -1,7 +1,7 @@
 import yt_dlp
 import os
 
-# License: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+# License: MIT-0
 
 def main():
     # 1. Choix de la langue
